@@ -1,0 +1,32 @@
+body{
+    margin: 0;
+    height: 100vh;
+    background-color: black;
+    overflow: hidden; /* hides the scrollbar in webpage */
+}
+span {
+    background: url(https://cdn-icons-png.magnific.com/512/513/513913.png?ga=GA1.1.430032196.1783867493);
+    width: 100px;
+    height: 100px;
+    pointer-events: none;
+    position: absolute;
+    background-size: cover;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    animation: animate 6s linear;
+}
+
+@keyframes animate {
+    0% {
+        transform: translate(-50%,-50%);
+        opacity: 1;
+        filter: hue-rotate(0);
+    }
+    100% {
+        transform: translate(-50%,-5000%);
+        opacity: 0;
+        filter: hue-rotate(720deg);
+    }
+    
+}
